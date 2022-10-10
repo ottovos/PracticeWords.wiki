@@ -1,3 +1,4 @@
 Mock up
  
-![PracticeWords](https://user-images.githubusercontent.com/52076106/194751662-88745642-c96f-4b1a-947b-09052cd109e0.png)
+
+![PracticeWords](https://user-images.githubusercontent.com/52076106/194846375-96578b13-20fa-4f7d-b5de-ece73af31a31.png)
